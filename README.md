@@ -94,7 +94,7 @@ An interactive dashboard that retrieves NASA's Astronomy Picture of the Day data
 - Applied machine learning and natural language processing techniques to support interdisciplinary research.
 - Assisted with data preparation, categorization, and analysis of textual datasets.
 
-## 📚 Professional Development
+## Professional Development
 
 - CodePath — AI Engineering (AI110, Honors)
 - CodePath — Advanced AI Engineering (AI301)
