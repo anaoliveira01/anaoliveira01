@@ -16,7 +16,7 @@ I enjoy building applications that combine intelligent systems, backend developm
 - 💻 Interested in Software Engineering, AI/ML, and Data Engineering opportunities
 - 🌎 Fluent in English and Portuguese
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 ### Programming Languages
 
@@ -43,7 +43,7 @@ I enjoy building applications that combine intelligent systems, backend developm
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 🎵 [AI Music Recommender](https://github.com/anaoliveira01/ai110-module3show-musicrecommendersimulation-starter)
 
@@ -81,7 +81,7 @@ An interactive dashboard that retrieves NASA's Astronomy Picture of the Day data
 
 **Technologies:** React, REST APIs, Recharts, React Router
 
-## 🔬 Research Experience
+## Research Experience
 
 ### Research Assistant | FIU Data Management Lab
 
