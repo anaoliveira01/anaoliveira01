@@ -17,7 +17,7 @@ Gosto de desenvolver aplicações que combinam sistemas inteligentes, desenvolvi
 - 🌎 Fluente em inglês e português
 - 🎵 Além da tecnologia, tenho interesse em música, moda e design
 
-## 🛠️ Competências Técnicas
+## Competências Técnicas
 
 ### Linguagens de Programação
 
@@ -44,7 +44,7 @@ Gosto de desenvolver aplicações que combinam sistemas inteligentes, desenvolvi
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
-## 🚀 Projetos em Destaque
+## Projetos em Destaque
 
 ### 🎵 [AI Music Recommender](https://github.com/anaoliveira01/ai110-module3show-musicrecommendersimulation-starter)
 
@@ -82,7 +82,7 @@ Dashboard interativo que consome dados da API Astronomy Picture of the Day da NA
 
 **Tecnologias:** React, REST APIs, Recharts, React Router
 
-## 🔬 Experiência em Pesquisa
+## Experiência em Pesquisa
 
 ### Assistente de Pesquisa | FIU Data Management Lab
 
@@ -95,7 +95,7 @@ Dashboard interativo que consome dados da API Astronomy Picture of the Day da NA
 - Aplicação de técnicas de aprendizado de máquina e processamento de linguagem natural em pesquisas interdisciplinares.
 - Apoio na preparação, categorização e análise de conjuntos de dados textuais.
 
-## 📚 Formação Complementar
+## Formação Complementar
 
 - CodePath — Engenharia de Inteligência Artificial (AI110, com distinção)
 - CodePath — Engenharia Avançada de Inteligência Artificial (AI301)
