@@ -1,3 +1,8 @@
+<p align="right">
+  <strong>🇺🇸 English</strong> |
+  <a href="README.pt-BR.md">🇧🇷 Português</a>
+</p>
+
 # Hi, I'm Ana Oliveira! 👋
 
 I'm a Computer Science graduate from Florida International University with a background in software engineering, artificial intelligence, and data-driven research.
